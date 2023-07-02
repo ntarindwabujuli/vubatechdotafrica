@@ -5,7 +5,7 @@ An update &amp; configured [ReactJS](https://reactjs.org), [TypeScript](https://
 # Getting Started
 
 ```bash
-git clone https://github.com/oreste-abizera/vuba-tech.git
+git clone https://github.com/ntarindwabujuli/vubatechdotafrica.git
 cd vuba-tech
 yarn install
 yarn dev
