@@ -1,0 +1,54 @@
+.expertize-item:hover {
+  background: rgba(0, 148, 255, 0.6);
+}
+
+.expertize-item:hover .text-title {
+  color: white;
+}
+
+.expertize-item:hover .text-description {
+  color: white;
+}
+.expertize-item:hover .expertize-number {
+  color: rgba(255, 255, 255, 0.04);
+}
+
+.expertize-item .expertize-number {
+  color: rgba(68, 176, 255, 0.16);
+}
+
+.expertize-item button {
+  background: linear-gradient(
+    96.54deg,
+    rgba(22, 199, 255, 0.67) 44.86%,
+    rgba(69, 141, 226, 0.828125) 66.1%,
+    #086db7 89.2%
+  );
+}
+
+.expertize-item:hover button {
+  background: linear-gradient(
+    96.54deg,
+    rgba(22, 199, 255, 0.335) 44.86%,
+    rgba(69, 141, 226, 0.414062) 66.1%,
+    rgba(8, 109, 183, 0.5) 89.2%
+  );
+}
+
+.home {
+  background: rgba(0, 0, 0, 0.7);
+  /* background-image: url("/img/categories/mac3.png"); */
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* .partner-shadow:before {
+  content:"";
+  position: absolute;
+  inset: 0;
+  transform: translate3d(0,0,-1px);
+  background: linear-gradient(90deg, #44FF9A -0.55%, #44B0FF 22.86%, #8B44FF 48.36%, #FF6644 73.33%, #EBFF70 99.34%);
+  filter: blur(35px);
+  clip-path: polygon(-100vmax -100vmax,100vmax -100vmax,100vmax 100vmax,-100vmax 100vmax,-100vmax -100vmax,0 0,0 100%,100% 100%,100% 0,0 0);
+} */
