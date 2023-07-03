@@ -8,13 +8,14 @@ import image1 from "../assets/images/Solutions/image (1).png";
 import image2 from "../assets/images/Solutions/image (1).png";
 import image3 from "../assets/images/Solutions/image (2).png";
 
-import image4 from "../assets/images/Solutions/image (3).png";
+import image4 from "../assets/images/Solutions/CISCO.png";
 import image5 from "../assets/images/Solutions/image (4).png";
 import image6 from "../assets/images/Solutions/image (5).png";
 
 import image7 from "../assets/images/Solutions/image (6).png";
 import image8 from "../assets/images/Solutions/image (1).png";
 import image9 from "../assets/images/Solutions/image (1).png";
+import image10 from "../assets/images/Solutions/image (7).png";
 
 const Solutions = () => {
   const softwareSolutions = [
@@ -27,27 +28,27 @@ const Solutions = () => {
     },
     {
       id: 2,
-      title: "PeoplesHR Cloud",
-      image: image2,
+      title: "Juraa",
+      image: image10,
       description:
-        "We bring to you a comprehensive intelligence security system to protect your entrance security, including People Inspection, Freight Inspection and Vehicle Inspection.",
+        "Juraa is the Enterprise Social Network (ESN) that comes with next-generation features which would help you boost the engagement levels within your organisation to its maximum potential and also go hand in with your goal of increasing employee productivity.",
     },
     {
       id: 3,
-      title: "PeoplesHR Cloud",
+      title: "Redefining Tracking And Access",
       image: image3,
       description:
-        "We bring to you a comprehensive intelligence security system to protect your entrance security, including People Inspection, Freight Inspection and Vehicle Inspection.",
+        "hSenid Tracking Solutions redefines tracking systems by designing, developing and providing solutions to track, secure and manage assets of companies, whether it is the employees, place or objects.",
     },
   ];
 
   const atmAndBankingSolutions = [
     {
       id: 1,
-      title: "PeoplesHR Cloud",
+      title: "Cisco Security Solutions",
       image: image4,
       description:
-        "We bring to you a comprehensive intelligence security system to protect your entrance security, including People Inspection, Freight Inspection and Vehicle Inspection.",
+        "Today’s technology trends like mobility, cloud, and the Internet of Things are multiplying the points of infiltration into your network. And attackers are getting more sophisticated.",
     },
     {
       id: 2,

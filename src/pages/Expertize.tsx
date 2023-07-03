@@ -59,7 +59,7 @@ const Expertize = (props: Props) => {
       id: 8,
       title: "Cloud Services",
       description:
-        "The Banking Sector in the East African region is faced with numerous challenges including a technology gap between the bank and the customer. Sybyl’s solutions leverages this opportunity to bridge the gap between customer and bank.",
+        "The Banking Sector in the East African region is faced with numerous challenges including a technology gap between the bank and the customer. VubaTech’s solutions leverages this opportunity to bridge the gap between customer and bank.",
     },
   ];
   return (

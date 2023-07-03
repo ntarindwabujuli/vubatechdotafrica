@@ -24,45 +24,45 @@ const SocialResponsiblities = (props: Props) => {
   const projects = [
     {
       id: 1,
-      title: "Fair Trade",
+      // title: "Fair Trade",
       image: image1,
-      description: "Program",
+      // description: "Program",
     },
     {
       id: 2,
-      title: "Fair Labor Association®",
+      // title: "Fair Labor Association®",
       image: image2,
-      description: "Program",
+      // description: "Program",
     },
     {
       id: 3,
-      title: "Regenerative Organic Certified™ Programs",
+      // title: "Regenerative Organic Certified™ Programs",
       image: image3,
-      description: "Program",
+      // description: "Program",
     },
     {
       id: 4,
-      title: "Migrant Workers",
+      // title: "Migrant Workers",
       image: image4,
-      description: "Program",
+      // description: "Program",
     },
     {
       id: 5,
-      title: "How We Work with Factories, Farms and Mills",
+      // title: "How We Work with Factories, Farms and Mills",
       image: image5,
       description: "",
     },
     {
       id: 6,
-      title: "Living Wage",
+      // title: "Living Wage",
       image: image6,
-      description: "Program",
+      // description: "Program",
     },
   ];
   const layers = [
     {
       id: 1,
-      title: "Donation equipment",
+      // title: "Donation equipment",
       image: layer1,
     },
     {

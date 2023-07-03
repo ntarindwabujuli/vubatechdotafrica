@@ -6,49 +6,46 @@ import projectBg from "../assets/images/projects.png";
 import image7 from "../assets/images/projects/4.png";
 import image8 from "../assets/images/projects/5.png";
 import image9 from "../assets/images/projects/6.png";
+import image10 from "../assets/images/projects/indian.png";
 
 const Projects = () => {
-    const moreProjects = [
-        {
-            id: 1,
-            title: "NGALI HOLDING",
-            image: image7,
-            description:
-              "Overview of the project Involved Supply and installation of Windows Servers and various Software Licenses",
-          },
-          {
-            id: 2,
-            title: "WATER FOR PEOPLE",
-            image: image8,
-            description:
-              "Overview of the project involved Supply and Installation of Ubiquity APs for various sites",
-          },
-          {
-            id: 3,
-            title: "INDIAN EMBASSY OF MALAWI",
-            image: image9,
-            description:
-              "This Project involved Supply and Installation of Various IT equipment",
-          }
-    ]
+  const moreProjects = [
+    {
+      id: 1,
+      title: "NGALI HOLDING",
+      image: image7,
+      description:
+        "Overview of the project Involved Supply and installation of Windows Servers and various Software Licenses",
+    },
+    {
+      id: 2,
+      title: "WATER FOR PEOPLE",
+      image: image8,
+      description:
+        "Overview of the project involved Supply and Installation of Ubiquity APs for various sites",
+    },
+    {
+      id: 3,
+      title: "INDIAN EMBASSY OF MALAWI",
+      image: image10,
+      description:
+        "This Project involved Supply and Installation of Various IT equipment",
+    },
+  ];
   return (
     <div className="ProjectsPage">
       <NavBar />
-        
-        <div className="h-[279px] w-full relative">
-          <img
-            src={projectBg}
-            alt=""
-            className="w-full h-full object-fit"
-          ></img>
-          <div className="absolute left-0 top-0 w-full h-full flex items-center justify-center">
-            <h1 className="text-white text-[50px] lg:text-[90px] font-extrabold">
-              Projects
-            </h1>
-          </div>
+
+      <div className="h-[279px] w-full relative">
+        <img src={projectBg} alt="" className="w-full h-full object-fit"></img>
+        <div className="absolute left-0 top-0 w-full h-full flex items-center justify-center">
+          <h1 className="text-white text-[50px] lg:text-[90px] font-extrabold">
+            Projects
+          </h1>
         </div>
+      </div>
       <DeliveredProjects />
-      
+
       <div className="mt-[30px] flex flex-wrap w-[95%] lg:w-[87%] mx-auto justify-around gap-y-[26px]">
         {moreProjects.map((project) => {
           return (
