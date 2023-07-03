@@ -62,7 +62,7 @@ const SocialResponsiblities = (props: Props) => {
   const layers = [
     {
       id: 1,
-      // title: "Donation equipment",
+      title: "Donation equipment",
       image: layer1,
     },
     {
@@ -74,7 +74,7 @@ const SocialResponsiblities = (props: Props) => {
       id: 3,
       title: "Rwanda Cyber Security",
       image: layer3,
-      // isActive: true,
+      isActive: false,
     },
   ];
   return (
@@ -216,7 +216,7 @@ const SocialResponsiblities = (props: Props) => {
                 className="w-full h-[270px] bg-gray-100 object-cover"
               />
               <h1 className="py-[3px] text-[#101828] font-normal text-[15px]">
-                {project.title}
+                {/* {project.title} */}
               </h1>
               <p className="text-[#667085]">{project.description}</p>
             </div>
