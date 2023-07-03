@@ -293,9 +293,12 @@ const Partners = () => {
                 key={first.id}
                 className="bg-white w-2/12 m-4 rounded-lg"
                 style={{
+                  borderRadius: "10px",
+                  background: "var(--base-white, #FFF)",
                   boxShadow:
-                    "16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
+                    "0px 4px 4px 0px rgba(35, 40, 105, 0.08), 16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)"
                 }}
+                
               >
                 <div className={first.containerClass}>
                   <img

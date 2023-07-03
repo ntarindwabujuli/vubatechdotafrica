@@ -43,7 +43,7 @@
   background-repeat: no-repeat;
 }
 
-/* .partner-shadow:before {
+ .partner-shadow:before {
   content:"";
   position: absolute;
   inset: 0;
@@ -51,4 +51,5 @@
   background: linear-gradient(90deg, #44FF9A -0.55%, #44B0FF 22.86%, #8B44FF 48.36%, #FF6644 73.33%, #EBFF70 99.34%);
   filter: blur(35px);
   clip-path: polygon(-100vmax -100vmax,100vmax -100vmax,100vmax 100vmax,-100vmax 100vmax,-100vmax -100vmax,0 0,0 100%,100% 100%,100% 0,0 0);
-} */
+} 
+
