@@ -16,6 +16,8 @@ import image7 from "../assets/images/Solutions/image (6).png";
 import image8 from "../assets/images/Solutions/image (1).png";
 import image9 from "../assets/images/Solutions/image (1).png";
 import image10 from "../assets/images/Solutions/image (7).png";
+import image11 from "../assets/images/Solutions/mac.png";
+import vmWare from "../assets/images/Solutions/vmw.png";
 
 const Solutions = () => {
   const softwareSolutions = [
@@ -52,14 +54,14 @@ const Solutions = () => {
     },
     {
       id: 2,
-      title: "PeoplesHR Cloud",
+      title: "POS Machines",
       image: image5,
       description:
-        "We bring to you a comprehensive intelligence security system to protect your entrance security, including People Inspection, Freight Inspection and Vehicle Inspection.",
+        "we offer a comprehensive suite of banking software and digital solutions. Our cutting-edge platforms enable financial institutions to provide secure online banking, mobile banking, and payment solutions to their customers.",
     },
     {
       id: 3,
-      title: "PeoplesHR Cloud",
+      title: "ATM Machine",
       image: image6,
       description:
         "We bring to you a comprehensive intelligence security system to protect your entrance security, including People Inspection, Freight Inspection and Vehicle Inspection.",
@@ -76,17 +78,17 @@ const Solutions = () => {
     },
     {
       id: 2,
-      title: "PeoplesHR Cloud",
-      image: image8,
+      title: "McAfee Complete Endpoint Protection",
+      image: image11,
       description:
-        "PeoplesHR Cloud is a cloud-based HR management software designed to simplify and streamline HR processes. It offers a range of features such as employee data management, leave and attendance tracking, performance management, recruitment, and payroll management.",
+        "McAfee Complete Endpoint Protection—Business provides a number of technologies to meet the needs of business customers. One common need is to protect data and ensure your business remains in compliance with government regulations.",
     },
     {
       id: 3,
-      title: "PeoplesHR Cloud",
-      image: image9,
+      title: "VMware Carbon Black Endpoint",
+      image: vmWare,
       description:
-        "We bring to you a comprehensive intelligence security system to protect your entrance security, including People Inspection, Freight Inspection and Vehicle Inspection.",
+        "Ensure comprehensive protection of your organization’s data and customer information against malware, non-malware and living-off-the-land attacks.",
     },
   ];
 

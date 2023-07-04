@@ -38,6 +38,16 @@ import image27 from "../assets/images/partners/Commvault_logo_2019 1.png";
 import image28 from "../assets/images/partners/Aruba_Networks_logo 1.png";
 import image29 from "../assets/images/partners/stratuscloud-logo.png";
 import image30 from "../assets/images/partners/Freshworks_Logo.png";
+import image31 from "../assets/images/partners/forcepoint.png";
+import image32 from "../assets/images/partners/grandstream.png";
+import image33 from "../assets/images/partners/PROXMOX-768x269.png";
+import image34 from "../assets/images/partners/redhat.png";
+import image35 from "../assets/images/partners/Suse-Logo-580x224_tcm67-102997.png";
+import image36 from "../assets/images/partners/Palo-Alto-Logo-1-410x150.png";
+import image37 from "../assets/images/partners/Check_Point_logo_2022.svg.png";
+import image38 from "../assets/images/partners/tenable-logo.png";
+import image39 from "../assets/images/partners/Barracuda-Networks-logo-e1527116571379.png";
+import image40 from "../assets/images/partners/hsei.png";
 
 const Partners = () => {
   const firstLow = [
@@ -296,9 +306,8 @@ const Partners = () => {
                   borderRadius: "10px",
                   background: "var(--base-white, #FFF)",
                   boxShadow:
-                    "0px 4px 4px 0px rgba(35, 40, 105, 0.08), 16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)"
+                    "0px 4px 4px 0px rgba(35, 40, 105, 0.08), 16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
                 }}
-                
               >
                 <div className={first.containerClass}>
                   <img

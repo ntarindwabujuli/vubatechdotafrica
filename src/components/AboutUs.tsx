@@ -12,9 +12,7 @@ const AboutUs = (props: Props) => {
       <p className="w-full max-w-[900px] text-center text-black mx-auto font-light">
         At VubaTech, we are a premier IT service provider specializing in
         delivering cutting-edge solutions tailored to meet the unique needs of
-        businesses worldwide. Our comprehensive range of services includes IT
-        outsourcing, ERP solutions, cloud migration, and cyber management
-        services.
+        businesses worldwide. 
       </p>
 
       <div className="flex flex-wrap my-20 w-[95%] lg:w-[85%] mx-auto gap-y-4">
@@ -40,8 +38,8 @@ const AboutUs = (props: Props) => {
             Africa, Asia and USA has provided support and system implementations
             to companies across Five African Countries in East and Southern
             African continent. We have physical offices in Bangladesh, USA,
-            Rwanda & Malawi, Also planning to expand the footprint into DRC,
-            Burundi and Zambia before end of 2024.
+            Rwanda & Malawi, Also planning to expand the footprint into DRC,Sri Lanka,
+            Burundi and Zambia before end of 2025.
           </p>
         </div>
       </div>
