@@ -7,6 +7,8 @@ import Partners from "./pages/Partners";
 import Solutions from "./pages/Solutions";
 import ContactUs from "./pages/ContactUs";
 import SocialResponsiblities from "./pages/SocialResponsiblities";
+import SocialResponsiblitiesDonation from "./pages/SocialResponsiblitiesDonation";
+import SocialResponsiblitiesTechinical from "./pages/SocialResponsiblitiesTechinical";
 
 const App = () => {
   return (
@@ -19,6 +21,8 @@ const App = () => {
         <Route path="/partners" Component={() => <Partners />} />
         <Route path="/solutions" Component={() => <Solutions />} />
         <Route path="/csr" Component={() => <SocialResponsiblities />} />
+        <Route path="/csrdonations" Component={() => <SocialResponsiblitiesDonation/>} />
+        <Route path="/csrworkshop" Component={() => <SocialResponsiblitiesTechinical/>} />
         <Route path="*" Component={() => <h1>---Not Found--</h1>} />
       </Routes>
     </div>

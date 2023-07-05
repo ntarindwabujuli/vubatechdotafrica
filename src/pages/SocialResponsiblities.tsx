@@ -7,7 +7,7 @@ import responsiblityBg from "@/assets/images/Responsibities/IMAGE.png";
 
 import layer1 from "../assets/images/Responsibities/IMAGE-1.png";
 import layer2 from "../assets/images/Responsibities/IMAGE-2.png";
-import layer3 from "../assets/images/Responsibities/cyber.png";
+import layer3 from "../assets/images/Responsibities/IMAGE-12.png";
 
 import whyImage from "../assets/images/Responsibities/IMAGE-3.png";
 
@@ -64,17 +64,20 @@ const SocialResponsiblities = (props: Props) => {
       id: 1,
       title: "Donation equipment",
       image: layer1,
+      link: "/csrdonations"
     },
     {
       id: 2,
       title: "Techinical Worksop",
       image: layer2,
+      link: "/csrworkshop"
     },
     {
       id: 3,
       title: "Rwanda Cyber Security",
       image: layer3,
       isActive: false,
+      link: "/csr"
     },
   ];
   return (
@@ -126,7 +129,7 @@ const SocialResponsiblities = (props: Props) => {
                       : "text-white text-2xl"
                   }
                 >
-                  {layer.title}
+                  <a href={layer.link}>{layer.title}</a>
                 </h1>
               </div>
             );

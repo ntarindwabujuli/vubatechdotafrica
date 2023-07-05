@@ -5,9 +5,9 @@ import NavBar from "@/components/NavBar";
 
 import responsiblityBg from "@/assets/images/Responsibities/IMAGE.png";
 
-import layer1 from "../assets/images/Responsibities/IMAGE-1.png";
+import layer1 from "../assets/images/Responsibities/IMAGE-11.png";
 import layer2 from "../assets/images/Responsibities/IMAGE-2.png";
-import layer3 from "../assets/images/Responsibities/IMAGE-10.png";
+import layer3 from "../assets/images/Responsibities/cyber.png";
 
 import whyImage from "../assets/images/Responsibities/IMAGE-3.png";
 
@@ -64,16 +64,20 @@ const SocialResponsiblities = (props: Props) => {
       id: 1,
       title: "Donation equipment",
       image: layer1,
+      link: "/csrdonations"
     },
     {
       id: 2,
       title: "Techinical Worksop",
       image: layer2,
+      link: "/csrworkshop"
     },
     {
       id: 3,
       title: "Rwanda Cyber Security",
       image: layer3,
+      isActive: false,
+      link: "/csr"
     },
   ];
   return (
@@ -102,18 +106,30 @@ const SocialResponsiblities = (props: Props) => {
               <div
                 key={layer.id}
                 style={
-                 {
+                  !layer.isActive
+                    ? {
                         backgroundImage: `url(${layer.image})`,
                         backgroundPosition: "center",
                       }
+                    : {
+                        boxShadow:
+                          "0px 12px 16px -4px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
+                      }
                 }
-                className={ "bg-white h-[400px] w-full py-24 flex flex-col justify-center items-center my-4 lg:w-[25%] "
+                className={
+                  layer.isActive
+                    ? "bg-white h-[400px] w-full py-24 flex flex-col justify-center items-center my-4 lg:w-[25%] "
+                    : "bg-white h-[400px] w-full py-24 flex flex-col justify-center items-center my-4 lg:w-[33%]"
                 }
               >
                 <h1
-                  className="text-white text-2xl"
+                  className={
+                    layer.isActive
+                      ? "px-8 text-2xl font-thin text-gray-500"
+                      : "text-white text-2xl"
+                  }
                 >
-                  <a href="/csr">{layer.title}</a>
+                  <a href={layer.link}>{layer.title}</a>
                 </h1>
               </div>
             );
