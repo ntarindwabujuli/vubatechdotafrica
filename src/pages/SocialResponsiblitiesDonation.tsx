@@ -7,7 +7,7 @@ import responsiblityBg from "@/assets/images/Responsibities/IMAGE.png";
 
 import layer1 from "../assets/images/Responsibities/IMAGE-1.png";
 import layer2 from "../assets/images/Responsibities/IMAGE-2.png";
-import layer3 from "../assets/images/Responsibities/cyber.png";
+import layer3 from "../assets/images/Responsibities/IMAGE-10.png";
 
 import whyImage from "../assets/images/Responsibities/IMAGE-3.png";
 
@@ -74,7 +74,6 @@ const SocialResponsiblities = (props: Props) => {
       id: 3,
       title: "Rwanda Cyber Security",
       image: layer3,
-      isActive: false,
     },
   ];
   return (
@@ -103,30 +102,18 @@ const SocialResponsiblities = (props: Props) => {
               <div
                 key={layer.id}
                 style={
-                  !layer.isActive
-                    ? {
+                 {
                         backgroundImage: `url(${layer.image})`,
                         backgroundPosition: "center",
                       }
-                    : {
-                        boxShadow:
-                          "0px 12px 16px -4px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
-                      }
                 }
-                className={
-                  layer.isActive
-                    ? "bg-white h-[400px] w-full py-24 flex flex-col justify-center items-center my-4 lg:w-[25%] "
-                    : "bg-white h-[400px] w-full py-24 flex flex-col justify-center items-center my-4 lg:w-[33%]"
+                className={ "bg-white h-[400px] w-full py-24 flex flex-col justify-center items-center my-4 lg:w-[25%] "
                 }
               >
                 <h1
-                  className={
-                    layer.isActive
-                      ? "px-8 text-2xl font-thin text-gray-500"
-                      : "text-white text-2xl"
-                  }
+                  className="text-white text-2xl"
                 >
-                  {layer.title}
+                  <a href="/csr">{layer.title}</a>
                 </h1>
               </div>
             );
