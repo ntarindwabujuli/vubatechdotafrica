@@ -3,20 +3,20 @@ import React from "react";
 import Footer from "@/components/Footer";
 import NavBar from "@/components/NavBar";
 
-import responsiblityBg from "@/assets/images/Responsibities/IMAGE.png";
+import responsiblityBg from "@/assets/images/Responsibities/donation/bg.png";
 
 import layer1 from "../assets/images/Responsibities/IMAGE-11.png";
 import layer2 from "../assets/images/Responsibities/IMAGE-2.png";
 import layer3 from "../assets/images/Responsibities/cyber.png";
 
-import whyImage from "../assets/images/Responsibities/IMAGE-3.png";
+import whyImage from "../assets/images/Responsibities/donation/IMAGE-4.png";
 
-import image1 from "../assets/images/Responsibities/IMAGE-4.png";
-import image2 from "../assets/images/Responsibities/IMAGE-5.png";
-import image3 from "../assets/images/Responsibities/IMAGE-6.png";
-import image4 from "../assets/images/Responsibities/IMAGE-7.png";
-import image5 from "../assets/images/Responsibities/IMAGE-8.png";
-import image6 from "../assets/images/Responsibities/IMAGE-9.png";
+import image1 from "../assets/images/Responsibities/donation/IMAGE.png";
+import image2 from "../assets/images/Responsibities/donation/IMAGE-1.png";
+import image3 from "../assets/images/Responsibities/donation/IMAGE-2.png";
+import image4 from "../assets/images/Responsibities/donation/IMAGE-3.png";
+import image5 from "../assets/images/Responsibities/donation/IMAGE-4.png";
+import image6 from "../assets/images/Responsibities/donation/IMAGE-5.png";
 
 type Props = {};
 
@@ -64,20 +64,20 @@ const SocialResponsiblities = (props: Props) => {
       id: 1,
       title: "Donation equipment",
       image: layer1,
-      link: "/csrdonations"
+      link: "/csrdonations",
     },
     {
       id: 2,
       title: "Techinical Worksop",
       image: layer2,
-      link: "/csrworkshop"
+      link: "/csrworkshop",
     },
     {
       id: 3,
       title: "Rwanda Cyber Security",
       image: layer3,
       isActive: false,
-      link: "/csr"
+      link: "/csr",
     },
   ];
   return (
@@ -138,23 +138,29 @@ const SocialResponsiblities = (props: Props) => {
       </div>
       <div className="why flex justify-center mt-4">
         <div className="why-content lg:w-7/12 w-full">
-          <h1 className="pb-2 px-2 text-3xl font-normal">Why</h1>
+          {/* <h1 className="pb-2 px-2 text-3xl font-normal">Why</h1> */}
           <p className="py-8 px-2">
-            With technology becoming increasingly pervasive, it is disconcerting
-            that only a minority of individuals possess the knowledge to protect
-            themselves against cyber-attacks. Research conducted in 2022 reveals
-            that a staggering 90% of businesses operating in Africa lack
-            adequate protection against such threats.
+            Laptops Donation by Vubatech to Nungamuwa Damsen Central College At
+            Vubatech, we believe in empowering individuals and communities
+            through the power of technology. As part of our ongoing commitment
+            to corporate social responsibility, we are delighted to announce our
+            recent initiative to donate laptops to Nungamuwa Damsen Central
+            College. Education is the key to unlocking opportunities and shaping
+            a brighter future. However, access to technology and digital
+            resources remains a challenge for many students, especially in
+            underserved communities. Recognizing this need, Vubatech has
+            partnered with Nungamuwa Damsen Central College to bridge the
+            digital divide and provide students with the tools they need to
+            thrive in the digital age.
           </p>
           <p className="pb-8 px-2">
-            As a result, South African companies suffer losses of $570 million
-            annually, Nigerian companies lose $500 million, and Kenyan companies
-            lose $36 million due to inadequate cyber security measures. During a
-            recent training session held on June 8, 2023, for IT staff working
-            in banks and financial institutions in collaboration with Vuba
-            Technologies, Srimal Shamida, the Managing Director of Vuba Tech in
-            Rwanda, emphasized the critical importance of protecting sensitive
-            banking information.
+            Through our laptop donation program, we aim to equip students at
+            Nungamuwa Damsen Central College with the necessary tools to enhance
+            their learning experiences. These laptops will enable students to
+            access online educational resources, conduct research, develop
+            digital skills, and explore new horizons. By providing these
+            essential devices, we hope to empower students and foster a passion
+            for learning in a technology-driven world.
           </p>
           <img src={whyImage} alt="why image" className="pb-8 px-2 w-full" />
         </div>
@@ -163,45 +169,28 @@ const SocialResponsiblities = (props: Props) => {
         <div className="where-content lg:w-9/12 w-full">
           <h1 className="pb-2 px-2 text-3xl font-normal">Where We Are</h1>
           <p className="py-8 px-2 lg:w-8/12">
-            Shamida asserts that by training their employees, banks can
-            effectively mitigate cyber risks and fortify their security
-            measures. "We have observed that some IT managers are unfamiliar
-            with the latest techniques for preventing cyber-attacks or lack
-            awareness of how they manifest. Our aim is to alleviate these
-            concerns for our clients, enabling them to operate confidently and
-            adopt secure technology practices," stated Shamida. Shamida further
-            explained, "There are individuals with academic degrees but possess
-            limited technological skills. Therefore, we are equipping them with
-            practical skills to enhance their expertise in this field." Cyber
-            security expert, Abel Lawrence, emphasized the need for continuous
-            education to ensure a comprehensive understanding of the latest
-            technologies. Lawrence insists that staying updated with
-            technological advancements should be accompanied by selecting
-            appropriate security measures to safeguard sensitive data.
+            We would like to extend our gratitude to the administration and
+            staff of Nungamuwa Damsen Central College for their collaboration
+            and support throughout this initiative. Their commitment to
+            education and the welfare of their students aligns perfectly with
+            our mission to make a positive impact on society. We also want to
+            express our sincere appreciation to our valued customers and
+            partners whose continued support enables us to carry out such
+            meaningful initiatives. It is through your trust and patronage that
+            we are able to give back to communities and make a difference in the
+            lives of individuals.
           </p>
           <p className="pb-8 px-2 lg:w-8/12">
-            "Hackers frequently target large corporations that house vital
-            information. Therefore, these institutions must implement advanced
-            protective measures," emphasized Lawrence. "They must establish
-            robust infrastructures, employ the most effective security
-            solutions, and recruit competent staff, as banks often face internal
-            fraud from current or former employees." The specialized security
-            system utilized in this training program is known as Palo Alto,
-            which the participants believe will significantly enhance the
-            operational efficiency of their respective companies. Rwanyenieri
-            Jackson, an employee at the Bank of Kigali, expressed his
-            appreciation for the training, stating that it equips him with the
-            necessary skills to prevent cyber-attacks effectively. "Palo Alto
-            incorporates cutting-edge technology that detects and thwarts
-            fraudulent attempts to breach our systems," shared Jackson. "While I
-            was already familiar with its usage, the training provided me with
-            valuable insights into new features. I intend to apply these newly
-            acquired skills to bolster our defenses." Research indicates that
-            60% of small businesses are forced to shut down within six months
-            after experiencing cyber-attack. The biannual training sessions
-            offered by Vuba Technologies empower employees of partnering
-            companies to adapt to the latest technological advancements,
-            enabling them to effectively counter cyber threats.
+            At Vubatech, we firmly believe in the transformative power of
+            education and technology. We are committed to supporting educational
+            institutions and empowering students to realize their full
+            potential. Through initiatives like the laptop donation to Nungamuwa
+            Damsen Central College, we aim to create a more inclusive and
+            equitable society where every individual has an equal opportunity to
+            succeed. Join us in celebrating this milestone as we embark on a
+            journey of transforming lives through technology. Together, we can
+            make a lasting impact and shape a brighter future for generations to
+            come.
           </p>
         </div>
       </div>
