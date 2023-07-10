@@ -55,35 +55,35 @@ const Partners = () => {
       id: 1,
       src: image1,
       description: "IBM",
-      containerClass: "pl-16 py-5",
+      containerClass: "flex justify-center py-5",
       class: "h-10",
     },
     {
       id: 2,
       src: image2,
       description: "SOPHOS",
-      containerClass: "pl-16",
+      containerClass: "flex justify-center",
       class: "h-20",
     },
     {
       id: 3,
       src: image3,
       description: "DELL",
-      containerClass: "pl-10 py-5",
+      containerClass: "flex justify-center py-5",
       class: "h-10",
     },
     {
       id: 4,
       src: image4,
       description: "D3",
-      containerClass: "pl-20 py-4",
+      containerClass: "flex justify-center py-4",
       class: "h-12",
     },
     {
       id: 5,
       src: image5,
       description: "Juniper",
-      containerClass: "pl-10 py-6",
+      containerClass: "flex justify-center py-6",
       class: "h-8",
     },
   ];
@@ -93,35 +93,35 @@ const Partners = () => {
       id: 1,
       src: image6,
       description: "APC",
-      containerClass: "pl-16",
+      containerClass: "flex justify-center",
       class: "w-20 h-20",
     },
     {
       id: 2,
       src: image7,
       description: "Lenovo",
-      containerClass: "pl-16 py-6",
+      containerClass: "flex justify-center py-6",
       class: "w-24 h-6",
     },
     {
       id: 3,
       src: image8,
       description: "Avaya",
-      containerClass: "pl-12 pt-7",
+      containerClass: "flex justify-center pt-7",
       class: "h-8",
     },
     {
       id: 4,
       src: image9,
       description: "MCfee",
-      containerClass: "pl-10",
+      containerClass: "flex justify-center",
       class: "h-20",
     },
     {
       id: 5,
       src: image10,
       description: "Oracle",
-      containerClass: "pl-10",
+      containerClass: "flex justify-center",
       class: "h-20",
     },
   ];
@@ -131,35 +131,35 @@ const Partners = () => {
       id: 1,
       src: image11,
       description: "Fortinet",
-      containerClass: "pl-6 py-7",
+      containerClass: "flex justify-center py-7",
       class: "w-30 h-5",
     },
     {
       id: 2,
       src: image12,
       description: "Broadcom",
-      containerClass: "pl-5 py-7",
+      containerClass: "flex justify-center py-7",
       class: "h-6",
     },
     {
       id: 3,
       src: image13,
       description: "Adobe",
-      containerClass: "pl-12 py-2",
+      containerClass: "flex justify-center py-2",
       class: "h-16",
     },
     {
       id: 4,
       src: image14,
       description: "Trend",
-      containerClass: "pl-10 py-4",
+      containerClass: "flex justify-center py-4",
       class: "h-10",
     },
     {
       id: 5,
       src: image15,
       description: "Brocade",
-      containerClass: "pl-12",
+      containerClass: "flex justify-center",
       class: "h-20",
     },
   ];
@@ -169,35 +169,35 @@ const Partners = () => {
       id: 1,
       src: image16,
       description: "hp",
-      containerClass: "pl-10 py-2",
+      containerClass: "flex justify-center py-2",
       class: "h-16",
     },
     {
       id: 2,
       src: image17,
       description: "ibm",
-      containerClass: "pl-16 py-5",
+      containerClass: "flex justify-center py-5",
       class: "h-10",
     },
     {
       id: 3,
       src: image18,
       description: "mikrotip",
-      containerClass: "pl-8 py-3",
+      containerClass: "flex justify-center py-3",
       class: "h-10",
     },
     {
       id: 4,
       src: image19,
       description: "vmware",
-      containerClass: "pl-7 py-7",
+      containerClass: "flex justify-center py-7",
       class: "h-6",
     },
     {
       id: 5,
       src: image20,
       description: "arista",
-      containerClass: "pl-10",
+      containerClass: "flex justify-center",
       class: "h-20",
     },
   ];
@@ -207,35 +207,35 @@ const Partners = () => {
       id: 1,
       src: image21,
       description: "savic",
-      containerClass: "pl-12 py-2",
+      containerClass: "flex justify-center py-2",
       class: "h-16",
     },
     {
       id: 2,
       src: image22,
       description: "Cisco",
-      containerClass: "pl-12 py-2",
+      containerClass: "flex justify-center py-2",
       class: "h-16",
     },
     {
       id: 3,
       src: image23,
       description: "Karspersky",
-      containerClass: "pl-20 py-5",
+      containerClass: "flex justify-center py-5",
       class: "h-10",
     },
     {
       id: 4,
       src: image24,
       description: "Microsoft",
-      containerClass: "pl-12 py-7",
+      containerClass: "flex justify-center py-7",
       class: "h-6",
     },
     {
       id: 5,
       src: image25,
       description: "Symantec",
-      containerClass: "pl-7 py-4",
+      containerClass: "flex justify-center py-4",
       class: "h-12",
     },
   ];
@@ -245,35 +245,35 @@ const Partners = () => {
       id: 1,
       src: image26,
       description: "huawei",
-      containerClass: "pl-10 py-2",
+      containerClass: "flex justify-center py-2",
       class: "h-16",
     },
     {
       id: 2,
       src: image27,
       description: "Commvault",
-      containerClass: "pl-10 py-8",
+      containerClass: "flex justify-center py-8",
       class: "h-6",
     },
     {
       id: 3,
       src: image28,
       description: "Aruba",
-      containerClass: "px-12 py-5",
+      containerClass: "flex justify-center py-5",
       class: "h-12",
     },
     {
       id: 4,
       src: image29,
       description: "stratuscloud",
-      containerClass: "pl-7 py-7",
+      containerClass: "flex justify-center py-7",
       class: "h-8",
     },
     {
       id: 5,
       src: image30,
       description: "Freshworks",
-      containerClass: "pl-4 py-7",
+      containerClass: "flex justify-center py-7",
       class: "h-9",
     },
   ];
@@ -351,6 +351,7 @@ const Partners = () => {
       class: "h-12",
     },
   ];
+
   return (
     <div className="PartnersPage">
       <NavBar />
@@ -368,13 +369,14 @@ const Partners = () => {
           </h1>
         </div>
       </div>
+
       <div className="parnters-container bg-gray-200 py-6">
-        <div className="first-low py-4 flex justify-center">
+        <div className="first-low lg:py-4 lg:flex justify-center">
           {firstLow.map((first) => {
             return (
               <div
                 key={first.id}
-                className="bg-white w-2/12 m-4 rounded-lg"
+                className="bg-white lg:w-2/12 w-[95%] lg:m-4 m-2 my-4 rounded-lg"
                 style={{
                   borderRadius: "10px",
                   background: "var(--base-white, #FFF)",
@@ -394,12 +396,12 @@ const Partners = () => {
           })}
         </div>
 
-        <div className="second-low py-4 flex justify-center">
+        <div className="second-low lg:py-4 lg:flex justify-center">
           {secondLow.map((second) => {
             return (
               <div
                 key={second.id}
-                className="bg-white w-2/12 m-4 rounded-lg"
+                className="bg-white lg:w-2/12 w-[95%] lg:m-4 m-2 my-4 rounded-lg"
                 style={{
                   boxShadow:
                     "16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
@@ -417,12 +419,12 @@ const Partners = () => {
           })}
         </div>
 
-        <div className="third-low py-4 flex justify-center">
+        <div className="third-low lg:py-4 lg:flex justify-center">
           {thirdLow.map((third) => {
             return (
               <div
                 key={third.id}
-                className="bg-white w-2/12 m-4 rounded-lg"
+                className="bg-white lg:w-2/12 w-[95%] lg:m-4 m-2 my-4 rounded-lg"
                 style={{
                   boxShadow:
                     "16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
@@ -440,12 +442,12 @@ const Partners = () => {
           })}
         </div>
 
-        <div className="fourth-low py-4 flex justify-center">
+        <div className="fourth-low lg:py-4 lg:flex justify-center">
           {fourthLow.map((fourth) => {
             return (
               <div
                 key={fourth.id}
-                className="bg-white w-2/12 m-4 rounded-lg"
+                className="bg-white lg:w-2/12 w-[95%] lg:m-4 m-2 my-4 rounded-lg"
                 style={{
                   boxShadow:
                     "16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
@@ -463,12 +465,12 @@ const Partners = () => {
           })}
         </div>
 
-        <div className="fifth-low py-4 flex justify-center">
+        <div className="fifth-low lg:py-4 lg:flex justify-center">
           {fifthLow.map((fifth) => {
             return (
               <div
                 key={fifth.id}
-                className="bg-white w-2/12 m-4 rounded-lg"
+                className="bg-white lg:w-2/12 w-[95%] lg:m-4 m-2 my-4 rounded-lg"
                 style={{
                   boxShadow:
                     "16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
@@ -486,12 +488,12 @@ const Partners = () => {
           })}
         </div>
 
-        <div className="sixth-low py-4 flex justify-center">
+        <div className="sixth-low lg:py-4 lg:flex justify-center">
           {sixthLow.map((sixth) => {
             return (
               <div
                 key={sixth.id}
-                className="bg-white w-2/12 m-4 rounded-lg"
+                className="bg-white lg:w-2/12 w-[95%] lg:m-4 m-2 my-4 rounded-lg"
                 style={{
                   boxShadow:
                     "16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
