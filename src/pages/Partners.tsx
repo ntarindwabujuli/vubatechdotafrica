@@ -277,78 +277,80 @@ const Partners = () => {
       class: "h-9",
     },
   ];
+
   const seventh = [
     {
       id: 1,
       src: image31,
       description: "savic",
-      containerClass: "pl-12 py-2",
-      class: "h-16",
+      containerClass: "flex justify-center py-5",
+      class: "h-10",
     },
     {
       id: 2,
       src: image32,
       description: "Cisco",
-      containerClass: "pl-12 py-2",
-      class: "h-16",
+      containerClass: "flex justify-center py-4",
+      class: "h-12",
     },
     {
       id: 3,
       src: image33,
       description: "Karspersky",
-      containerClass: "pl-20 py-5",
+      containerClass: "flex justify-center py-5",
       class: "h-10",
     },
     {
       id: 4,
       src: image34,
       description: "Microsoft",
-      containerClass: "pl-12 py-7",
+      containerClass: "flex justify-center py-7",
       class: "h-6",
     },
     {
       id: 5,
       src: image35,
       description: "Symantec",
-      containerClass: "pl-7 py-4",
+      containerClass: "flex justify-center py-4",
       class: "h-12",
     },
   ];
+
   const eight = [
     {
       id: 1,
       src: image36,
       description: "savic",
-      containerClass: "pl-12 py-2",
+      containerClass: "flex justify-center py-2",
       class: "h-16",
     },
     {
       id: 2,
       src: image37,
       description: "Cisco",
-      containerClass: "pl-12 py-2",
+      containerClass: "flex justify-center py-2",
       class: "h-16",
     },
     {
       id: 3,
       src: image38,
       description: "Karspersky",
-      containerClass: "pl-20 py-5",
+      containerClass: "flex justify-center py-5",
       class: "h-10",
     },
     {
       id: 4,
       src: image39,
       description: "Microsoft",
-      containerClass: "pl-12 py-7",
+      containerClass: "flex justify-center py-7",
       class: "h-6",
     },
     {
       id: 5,
       src: image40,
       description: "Symantec",
-      containerClass: "pl-7 py-4",
-      class: "h-12",
+      containerClass: "flex justify-center py-6",
+      class: "h-8",
     },
   ];
 
@@ -510,12 +512,13 @@ const Partners = () => {
             );
           })}
         </div>
-        <div className="sixth-low py-4 flex justify-center">
+
+        <div className="seventh-low lg:py-4 lg:flex justify-center">
           {seventh.map((sixth) => {
             return (
               <div
                 key={sixth.id}
-                className="bg-white w-2/12 m-4 rounded-lg"
+                className="bg-white lg:w-2/12 w-[95%] lg:m-4 m-2 my-4 rounded-lg"
                 style={{
                   boxShadow:
                     "16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
@@ -532,13 +535,13 @@ const Partners = () => {
             );
           })}
         </div>
-        <div className="sixth-low py-4 flex justify-center">
 
+        <div className="eighth-low lg:py-4 lg:flex justify-center">
           {eight.map((sixth) => {
             return (
               <div
                 key={sixth.id}
-                className="bg-white w-2/12 m-4 rounded-lg"
+                className="bg-white lg:w-2/12 w-[95%] lg:m-4 m-2 my-4 rounded-lg"
                 style={{
                   boxShadow:
                     "16px 12px 16px 12px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",

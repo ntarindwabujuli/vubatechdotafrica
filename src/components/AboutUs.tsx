@@ -37,8 +37,8 @@ const AboutUs = (props: Props) => {
             multi-division system Integration & Software Company operating in
             Africa, Asia and USA has provided support and system implementations
             to companies across Five African Countries in East and Southern
-            African continent. We have physical offices in Bangladesh, USA,
-            Rwanda & Malawi, Also planning to expand the footprint into DRC,Sri Lanka,
+            African continent. We have physical offices in Bangladesh, USA,Sri Lanka,
+            Rwanda & Malawi, Also planning to expand the footprint into DRC,
             Burundi and Zambia before end of 2025.
           </p>
         </div>
