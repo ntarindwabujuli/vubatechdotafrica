@@ -68,7 +68,7 @@ const Solutions = () => {
     },
   ];
 
-  const endPointSolutions = [
+  // const endPointSolutions = [
     // {
     //   id: 1,
     //   title: "Karspersky Enpoint Security Cloud Plus",
@@ -90,7 +90,7 @@ const Solutions = () => {
     //   description:
     //     "Ensure comprehensive protection of your organization’s data and customer information against malware, non-malware and living-off-the-land attacks.",
     // },
-  ];
+  // ];
 
   return (
     <div className="endPointssPage">
@@ -125,7 +125,7 @@ const Solutions = () => {
         <div className="w-2/12"></div>
       </div>
 
-      <div className="bg-[#F1F6FB] pb-8">
+      {/* <div className="bg-[#F1F6FB] pb-8">
         <div className="softwares-container" id="softwares">
           <h1 className="text-black py-[20px] text-center font-bold text-[32px]">
             Software Solutions
@@ -155,7 +155,7 @@ const Solutions = () => {
               </div>
             ))}
           </div>
-        </div>
+        </div> */}
 
         <div className="atmAndBankings-container" id="atmAndBankings">
           <h1 className="text-black py-[20px] text-center font-bold text-[32px]">
