@@ -20,29 +20,29 @@ import image11 from "../assets/images/Solutions/mac.png";
 import vmWare from "../assets/images/Solutions/vmw.png";
 
 const Solutions = () => {
-  const softwareSolutions = [
-    {
-      id: 1,
-      title: "PeoplesHR Cloud",
-      image: image1,
-      description:
-        "PeoplesHR Cloud is a cloud-based HR management software designed to simplify and streamline HR processes. It offers a range of features such as employee data management, leave and attendance tracking, performance management, recruitment, and payroll management.",
-    },
-    {
-      id: 2,
-      title: "Juraa",
-      image: image10,
-      description:
-        "Juraa is the Enterprise Social Network (ESN) that comes with next-generation features which would help you boost the engagement levels within your organisation to its maximum potential and also go hand in with your goal of increasing employee productivity.",
-    },
-    {
-      id: 3,
-      title: "Redefining Tracking And Access",
-      image: image3,
-      description:
-        "hSenid Tracking Solutions redefines tracking systems by designing, developing and providing solutions to track, secure and manage assets of companies, whether it is the employees, place or objects.",
-    },
-  ];
+  // const softwareSolutions = [
+  //   {
+  //     id: 1,
+  //     title: "PeoplesHR Cloud",
+  //     image: image1,
+  //     description:
+  //       "PeoplesHR Cloud is a cloud-based HR management software designed to simplify and streamline HR processes. It offers a range of features such as employee data management, leave and attendance tracking, performance management, recruitment, and payroll management.",
+  //   },
+  //   {
+  //     id: 2,
+  //     title: "Juraa",
+  //     image: image10,
+  //     description:
+  //       "Juraa is the Enterprise Social Network (ESN) that comes with next-generation features which would help you boost the engagement levels within your organisation to its maximum potential and also go hand in with your goal of increasing employee productivity.",
+  //   },
+  //   {
+  //     id: 3,
+  //     title: "Redefining Tracking And Access",
+  //     image: image3,
+  //     description:
+  //       "hSenid Tracking Solutions redefines tracking systems by designing, developing and providing solutions to track, secure and manage assets of companies, whether it is the employees, place or objects.",
+  //   },
+  // ];
 
   const atmAndBankingSolutions = [
     {
@@ -68,29 +68,29 @@ const Solutions = () => {
     },
   ];
 
-  // const endPointSolutions = [
-    // {
-    //   id: 1,
-    //   title: "Karspersky Enpoint Security Cloud Plus",
-    //   image: image7,
-    //   description:
-    //     "Kaspersky Endpoint Security Cloud Plus is a robust cybersecurity solution for businesses, offering advanced protection against malware, ransomware, and phishing attacks.",
-    // },
-    // {
-    //   id: 2,
-    //   title: "McAfee Complete Endpoint Protection",
-    //   image: image11,
-    //   description:
-    //     "McAfee Complete Endpoint Protection—Business provides a number of technologies to meet the needs of business customers. One common need is to protect data and ensure your business remains in compliance with government regulations.",
-    // },
-    // {
-    //   id: 3,
-    //   title: "VMware Carbon Black Endpoint",
-    //   image: vmWare,
-    //   description:
-    //     "Ensure comprehensive protection of your organization’s data and customer information against malware, non-malware and living-off-the-land attacks.",
-    // },
-  // ];
+  const endPointSolutions = [
+    {
+      id: 1,
+      title: "Karspersky Enpoint Security Cloud Plus",
+      image: image7,
+      description:
+        "Kaspersky Endpoint Security Cloud Plus is a robust cybersecurity solution for businesses, offering advanced protection against malware, ransomware, and phishing attacks.",
+    },
+    {
+      id: 2,
+      title: "McAfee Complete Endpoint Protection",
+      image: image11,
+      description:
+        "McAfee Complete Endpoint Protection—Business provides a number of technologies to meet the needs of business customers. One common need is to protect data and ensure your business remains in compliance with government regulations.",
+    },
+    {
+      id: 3,
+      title: "VMware Carbon Black Endpoint",
+      image: vmWare,
+      description:
+        "Ensure comprehensive protection of your organization’s data and customer information against malware, non-malware and living-off-the-land attacks.",
+    },
+  ];
 
   return (
     <div className="endPointssPage">
@@ -125,8 +125,8 @@ const Solutions = () => {
         <div className="w-2/12"></div>
       </div>
 
-      {/* <div className="bg-[#F1F6FB] pb-8">
-        <div className="softwares-container" id="softwares">
+      <div className="bg-[#F1F6FB] pb-8">
+        {/* <div className="softwares-container" id="softwares">
           <h1 className="text-black py-[20px] text-center font-bold text-[32px]">
             Software Solutions
           </h1>
