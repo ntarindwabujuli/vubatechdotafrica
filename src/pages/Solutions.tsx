@@ -69,27 +69,27 @@ const Solutions = () => {
   ];
 
   const endPointSolutions = [
-    {
-      id: 1,
-      title: "Karspersky Enpoint Security Cloud Plus",
-      image: image7,
-      description:
-        "Kaspersky Endpoint Security Cloud Plus is a robust cybersecurity solution for businesses, offering advanced protection against malware, ransomware, and phishing attacks.",
-    },
-    {
-      id: 2,
-      title: "McAfee Complete Endpoint Protection",
-      image: image11,
-      description:
-        "McAfee Complete Endpoint Protection—Business provides a number of technologies to meet the needs of business customers. One common need is to protect data and ensure your business remains in compliance with government regulations.",
-    },
-    {
-      id: 3,
-      title: "VMware Carbon Black Endpoint",
-      image: vmWare,
-      description:
-        "Ensure comprehensive protection of your organization’s data and customer information against malware, non-malware and living-off-the-land attacks.",
-    },
+    // {
+    //   id: 1,
+    //   title: "Karspersky Enpoint Security Cloud Plus",
+    //   image: image7,
+    //   description:
+    //     "Kaspersky Endpoint Security Cloud Plus is a robust cybersecurity solution for businesses, offering advanced protection against malware, ransomware, and phishing attacks.",
+    // },
+    // {
+    //   id: 2,
+    //   title: "McAfee Complete Endpoint Protection",
+    //   image: image11,
+    //   description:
+    //     "McAfee Complete Endpoint Protection—Business provides a number of technologies to meet the needs of business customers. One common need is to protect data and ensure your business remains in compliance with government regulations.",
+    // },
+    // {
+    //   id: 3,
+    //   title: "VMware Carbon Black Endpoint",
+    //   image: vmWare,
+    //   description:
+    //     "Ensure comprehensive protection of your organization’s data and customer information against malware, non-malware and living-off-the-land attacks.",
+    // },
   ];
 
   return (
