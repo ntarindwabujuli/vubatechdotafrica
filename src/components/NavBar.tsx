@@ -54,6 +54,10 @@ const NavBar = (props: Props) => {
               {" "}
               <a href="/csr">CSR</a>{" "}
             </li>
+            <li className="px-2 text-md font-normal">
+              {" "}
+              <a href="https://domains.vubatech.africa">Domains</a>{" "}
+            </li>
           </ul>
         </div>
         <div className="lg:w-2/12 lg:p-4 lg:flex hidden">
