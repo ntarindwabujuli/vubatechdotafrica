@@ -3,10 +3,11 @@ import Footer from "../components/Footer";
 import contactBg from "../assets/images/contactus.png";
 import getInTouchImage from "../assets/images/contact_us/Image.png";
 import image1 from "../assets/images/contact_us/Image (1).png";
-import image2 from "../assets/images/contact_us/Image (2).png";
 import image3 from "../assets/images/contact_us/Image (3).png";
 import image4 from "../assets/images/contact_us/Image (4).png";
-import image5 from "../assets/images/contact_us/Image (5).png";
+import bangladesh from "../assets/images/contact_us/bangladesh.png";
+import zambia from "../assets/images/contact_us/Flag_of_Zambia.svg.png";
+import srilanka from "../assets/images/contact_us/srilanka.jpg";
 
 const ContactUs = () => {
   const countriess = [
@@ -19,7 +20,7 @@ const ContactUs = () => {
     },
     { 
       id: 2, 
-      image: image2, 
+      image: zambia, 
       phone: "+260 767 288 903", 
       email: "info@vubatech.africa", 
       location: "Block 67F3, Chilimbulu Road, Chilenje, Lusaka, Zambia." 
@@ -39,8 +40,15 @@ const ContactUs = () => {
       location: "#89139 Las Vegas, Nevada, United States" 
     },
     { 
+      id: 4, 
+      image: bangladesh, 
+      phone: "+880 195 372 2397", 
+      email: "info@vubatech.africa", 
+      location: "Al-Basir Plaza, 205/5, Kamalapur Box Culvert Rd, Dhaka 1000" 
+    },
+    { 
       id: 5, 
-      image: image5, 
+      image: srilanka, 
       phone: "+94 777 336 191", 
       email: "info@vubatech.africa", 
       location: "18/4, Kynsey Road, Colombo 08, Sri Lanka." 
