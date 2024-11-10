@@ -181,7 +181,7 @@ const NavBar = (props: Props) => {
             </li>
             <li>
               <a
-                href="https://domains.vubatech.africa"
+                href="https://domains.vubatech.rw"
                 className="block text-lg font-medium transition-all duration-300 transform hover:text-[#FFED00] hover:scale-105"
               >
                 Domains
