@@ -79,7 +79,12 @@ const ContactUs = () => {
             </div>
             <div className="mb-6">
               <label className="text-lg font-medium block mb-2">Message</label>
-              <textarea className="w-full p-3 border border-gray-300 rounded-md shadow-sm focus:border-blue-400 focus:ring-1 focus:ring-blue-400 transition" rows="4" placeholder="Your message..."></textarea>
+              <textarea
+  className="w-full p-3 border border-gray-300 rounded-md shadow-sm focus:border-blue-400 focus:ring-1 focus:ring-blue-400 transition"
+  rows={4} // Ensure this is a number, not a string
+  placeholder="Your message..."
+></textarea>
+
             </div>
             <div className="flex items-center mb-6">
               <input type="checkbox" className="mr-2" required />
