@@ -1,107 +1,116 @@
 import Footer from "@/components/Footer";
 import NavBar from "@/components/NavBar";
-import React from "react";
-import expertizeImagr from "@/assets/images/expertise.png";
+import Reveal from "@/components/Reveal";
+import PageHero from "@/components/PageHero";
+import expertizeImage from "@/assets/images/expertise.png";
+import { HugeiconsIcon } from "@hugeicons/react";
+import {
+  ServerStack01Icon,
+  ConnectIcon,
+  ShieldIcon,
+  ComputerIcon,
+  BankIcon,
+  BubbleChatIcon,
+  DashboardSquare01Icon,
+  CloudIcon,
+} from "@hugeicons/core-free-icons";
 
-type Props = {};
+const expertizeData = [
+  {
+    id: 1,
+    icon: ServerStack01Icon,
+    title: "Data Center / Enterprise Infrastructure Solutions",
+    description:
+      "VubaTech has vast expertise in deploying mission-critical Server and Storage infrastructures for customers in East Africa. We continue to deploy and support large infrastructure projects for leading businesses across the region.",
+  },
+  {
+    id: 2,
+    icon: ConnectIcon,
+    title: "Enterprise Networking & Infrastructure Cabling",
+    description:
+      "The rush of cloud computing, virtualization and mobility has created unforeseen network challenges within organizations — we design networks built to scale.",
+  },
+  {
+    id: 3,
+    icon: ShieldIcon,
+    title: "Data Center / Enterprise Security",
+    description:
+      "Access to information is key, and consumerization of IT is pushing the limits of access. We want information anytime, anywhere, on any device — so security is paramount.",
+  },
+  {
+    id: 4,
+    icon: ComputerIcon,
+    title: "Personal Computing & Office Automation",
+    description:
+      "IT is a combination of applications, data and ICT infrastructure. Infrastructure provides the vehicle, data creates the knowledge repository, and applications drive the results you expect.",
+  },
+  {
+    id: 5,
+    icon: BankIcon,
+    title: "Banking & Payment Solutions",
+    description:
+      "VubaTech has vast expertise in deploying mission-critical banking and payment infrastructures, supporting large projects for leading financial businesses across East Africa.",
+  },
+  {
+    id: 6,
+    icon: BubbleChatIcon,
+    title: "Unified Communications & Contact Center",
+    description:
+      "Communication is key. Today, businesses make decisions faster and stay more agile through ever-evolving communication and collaboration technologies.",
+  },
+  {
+    id: 7,
+    icon: DashboardSquare01Icon,
+    title: "Business Applications",
+    description:
+      "Organizations need critical IT systems to always be available. As challenges grow with complex regulations and cost pressures, IT becomes the platform for success at every scale.",
+  },
+  {
+    id: 8,
+    icon: CloudIcon,
+    title: "Cloud Services",
+    description:
+      "The banking sector in East Africa faces a technology gap between bank and customer. VubaTech’s cloud solutions leverage this opportunity to bridge that gap.",
+  },
+];
 
-const Expertize = (props: Props) => {
-  const expertizeData = [
-    {
-      id: 1,
-      title: "Data Center / Enterprise Infrastructure Solutions",
-      description:
-        "VubaTech has vast expertise in deploying mission-critical Server and Storage infrastructures for customers in East Africa. We continue to deploy and support large infrastructure projects for leading businesses across East Africa.",
-    },
-    {
-      id: 2,
-      title: "Data Center / Enterprise Networking and Infrastructure Cabling",
-      description:
-        "The rush of cloud computing, virtualization, and mobility has created unforeseen network problems within organizations.",
-    },
-    {
-      id: 3,
-      title: "Data Center / Enterprise Security",
-      description:
-        "Access to information is key and consumerisation of IT is pushing limits of access to information. As a 21st century human being we want access to information anytime, anywhere, on any device, and on the device of our choice. Security is therefore paramount.",
-    },
-    ,
-    {
-      id: 4,
-      title: "Personal Computing & Office Automation Solutions",
-      description:
-        "Information Technology in true sense is a combination of Applications, Data and ICT Infrastructure. Infrastructure provides the necessary vehicle while data creates the necessary knowledge repository, Applications provide necessary business drivers to help achieve results expected.",
-    },
-    ,
-    {
-      id: 5,
-      title: "Banking & Payment Solutions",
-      description:
-        "VubaTech has vast expertise in deploying mission-critical Server and Storage infrastructures for customers in East Africa. We continue to deploy and support large infrastructure projects for leading businesses across East Africa.",
-    },
-    ,
-    {
-      id: 6,
-      title:
-        "Unified Communications, Collaborations & Contact Center Solutions.",
-      description:
-        "Communication is key. Interaction with fellow colleagues, friends, and family are driven through ever-evolving communication and collaboration technologies. Today, businesses are able to make decisions faster and be more agile through collaboration.",
-    },
-    ,
-    {
-      id: 7,
-      title: "Business Applications",
-      description:
-        "Any organization needs to ensure that critical IT systems are always available to support core business functions. The multitude of business and operational challenges keeps increasing year to year driven by complex regulations, increased service demands and overflowing cost pressures. Information Technology becomes the platform for success in organizations of all sizes, services and support needs are changing.",
-    },
-    ,
-    {
-      id: 8,
-      title: "Cloud Services",
-      description:
-        "The Banking Sector in the East African region is faced with numerous challenges including a technology gap between the bank and the customer. VubaTech’s solutions leverages this opportunity to bridge the gap between customer and bank.",
-    },
-  ];
+const Expertize = () => {
   return (
-    <div className="">
+    <div className="ExpertizePage">
       <NavBar />
-      <div className="h-[279px] w-full relative">
-        <img
-          src={expertizeImagr}
-          alt=""
-          className="w-full h-full object-fit"
-        ></img>
-        <div className="absolute left-0 top-0 w-full h-full flex items-center justify-center">
-          <h1 className="text-white text-[50px] lg:text-[90px] font-extrabold">
-            Expertize
-          </h1>
+      <PageHero title="Expertise" image={expertizeImage} subtitle="Deep, multi-domain capability — from data centers to cloud and security." />
+
+      <section className="bg-[#F7FAFD] py-20">
+        <Reveal className="text-center">
+          <span className="eyebrow justify-center">What we do best</span>
+          <h2 className="section-title mt-4">Areas of Expertise</h2>
+          <p className="mx-auto mt-4 max-w-xl text-slate-500">
+            Eight core domains where VubaTech delivers end-to-end, mission-critical solutions.
+          </p>
+        </Reveal>
+
+        <div className="mx-auto mt-14 grid w-[92%] max-w-6xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {expertizeData.map((item, i) => (
+            <Reveal key={item.id} delay={(i % 3) * 80}>
+              <article className="group relative h-full overflow-hidden rounded-2xl border border-slate-100 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-card">
+                {/* top accent bar */}
+                <span className="absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-brand to-brand-deep transition-transform duration-300 group-hover:scale-x-100" />
+                <div className="flex items-center justify-between">
+                  <div className="inline-grid h-14 w-14 place-items-center rounded-2xl bg-brand/10 text-brand transition-all duration-300 group-hover:bg-brand group-hover:text-white">
+                    <HugeiconsIcon icon={item.icon} size={28} />
+                  </div>
+                  <span className="text-sm font-bold tracking-widest text-slate-300">
+                    {item.id.toString().padStart(2, "0")}
+                  </span>
+                </div>
+                <h3 className="mt-6 text-[19px] font-bold leading-snug text-ink">{item.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-slate-500">{item.description}</p>
+              </article>
+            </Reveal>
+          ))}
         </div>
-      </div>
-      <div className="flex flex-wrap px-4 lg:px-0">
-        {expertizeData.map((expertizeItem) => {
-          return (
-            <div
-              key={expertizeItem?.id}
-              className="expertize-item w-full lg:w-1/2 min-h-[514px] flex justify-end items-end bg-white relative"
-            >
-              <h1
-                className="absolute left-2 lg:left-[105px] top-[28px] text-[250px] leading-[300px] font-normal border-[4px] border-transparent expertize-number"
-                // style={{ color: "" }}
-              >
-                {expertizeItem?.id.toString().padStart(2, "0")}
-              </h1>
-              <div className="mr-[52px] mb-[46px] w-full max-w-[516px]">
-                <h1 className="text-[#085F9E] text-[40px] leading-[50px] font-bold min-h-[150px] text-title">
-                  {expertizeItem?.title}
-                </h1>
-                <p className="text-[#747474] text-[15px] font-normal leading-[18px] min-h-[127px] mt-4 text-description">
-                  {expertizeItem?.description}
-                </p>
-              </div>
-            </div>
-          );
-        })}
-      </div>
+      </section>
+
       <Footer />
     </div>
   );

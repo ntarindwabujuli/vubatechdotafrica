@@ -1,88 +1,89 @@
-import React from "react";
 import image1 from "../assets/images/projects/1.png";
 import image2 from "../assets/images/projects/2.png";
 import image3 from "../assets/images/projects/3.png";
 import image4 from "../assets/images/projects/4.png";
 import image5 from "../assets/images/projects/5.png";
 import image6 from "../assets/images/projects/6.png";
+import Reveal from "./Reveal";
 
-type Props = {};
-
-const DeliveredProjects = (props: Props) => {
+const DeliveredProjects = () => {
   const projects = [
     {
       id: 1,
-      title: "RWANDA INTERNET EXCHANGE POINT(RINEX)DR-DISASTER RECOVERY SITE",
+      title: "RWANDA INTERNET EXCHANGE POINT (RINEX) DR-DISASTER RECOVERY SITE",
       image: image1,
       description:
-        "Overview of the Project, The Project involved Supply, Installation and configuration of, Cisco Routers, Cisco Switches, EMC Hyper Converged Infrastructure at Primary and DR sites, SOPHOS firewalls and JUNIPER DATACENTER SWITCHES",
+        "Supply, installation and configuration of Cisco Routers, Cisco Switches, EMC Hyper Converged Infrastructure at Primary and DR sites, SOPHOS firewalls and JUNIPER datacenter switches.",
     },
     {
       id: 2,
-      title: "FEDA/AFREXIM BANK -MAIN DATACENTER",
+      title: "FEDA / AFREXIM BANK — MAIN DATACENTER",
       image: image2,
       description:
-        "Overview of the project Involved Supply, Installation Configuration and Training of PALOALTO PAN-PA-460 two Firewall active and Redundancy including HA (High Availability)",
+        "Supply, installation, configuration and training on PALOALTO PAN-PA-460 — two firewalls active and redundant, including High Availability (HA).",
     },
     {
       id: 3,
-      title: "DAVIS CAMPUS-AKILAH COLLEGE FOR WOMEN",
+      title: "DAVIS CAMPUS — AKILAH COLLEGE FOR WOMEN",
       image: image3,
       description:
-        "Overview of the project Involved Supply, Installation and Configuration Cisco Meraki Solutions, Including Meraki Firewall, Switches, and Aps , VUBA TECH partnership with Cisco Systems across a wide range of IT networking projects",
+        "Supply, installation and configuration of Cisco Meraki solutions including Meraki Firewall, Switches and APs — a VubaTech partnership with Cisco Systems across a wide range of networking projects.",
     },
     {
       id: 4,
       title: "UNGUKA BANK",
       image: image4,
       description:
-        "Overview of the project Involved Supply, Installation and Configuration of Windows Servers",
+        "Supply, installation and configuration of Windows Servers.",
     },
     {
       id: 5,
       title: "BANK OF CEYLON",
       image: image5,
       description:
-        "Bank of Ceylon is the biggest bank in Sri Lanka Overview of the project Involved Supply Installation and Configuration of Local Area Networks, FIBER Network Installation and the Security systems for 170 Branches across the country",
+        "Bank of Ceylon is the biggest bank in Sri Lanka. Supply, installation and configuration of Local Area Networks, fiber network installation and security systems for 170 branches across the country.",
     },
     {
       id: 6,
       title: "GIZ MALAWI",
       image: image6,
       description:
-        "Overview of the project Involved Supply and Installation of ICT Equipment for Various Project",
+        "Supply and installation of ICT equipment for various projects.",
     },
   ];
+
   return (
-    <div className="pb-10">
-      <h1 className="text-black py-[44px] text-center font-bold text-[42px]">
-        Delivered Projects
-      </h1>
-      <div className="mt-[30px] flex flex-wrap w-[95%] lg:w-[87%] mx-auto justify-around gap-y-[26px]">
-        {projects.map((project) => {
-          return (
-            <div
-              key={project.id}
-              className="bg-white p-[24px] pb-[32px] w-full lg:w-[30%]"
-              style={{
-                boxShadow:
-                  "0px 12px 16px -4px rgba(16, 24, 40, 0.08), 0px 4px 6px -2px rgba(16, 24, 40, 0.03)",
-              }}
-            >
-              <img
-                src={project.image}
-                alt=""
-                className="w-full h-[240px] bg-gray-100"
-              />
-              <h1 className="py-[32px] text-[#101828] font-bold text-[18px]">
-                {project.title}
-              </h1>
-              <p className="text-[#667085]">{project.description}</p>
-            </div>
-          );
-        })}
+    <section className="py-20">
+      <Reveal className="text-center">
+        <span className="eyebrow justify-center">Our work</span>
+        <h2 className="section-title mt-4">Delivered Projects</h2>
+      </Reveal>
+
+      <div className="mx-auto mt-12 grid w-[92%] max-w-6xl grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
+        {projects.map((project, i) => (
+          <Reveal key={project.id} delay={(i % 3) * 90}>
+            <article className="card group flex h-full flex-col overflow-hidden p-0">
+              <div className="relative h-[220px] overflow-hidden">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink/30 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+              </div>
+              <div className="flex flex-1 flex-col p-6">
+                <h3 className="text-[16px] font-bold leading-snug text-ink">
+                  {project.title}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-slate-500">
+                  {project.description}
+                </p>
+              </div>
+            </article>
+          </Reveal>
+        ))}
       </div>
-    </div>
+    </section>
   );
 };
 

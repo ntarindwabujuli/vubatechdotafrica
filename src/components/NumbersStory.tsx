@@ -1,82 +1,56 @@
-import React from "react";
-import numbersGradient from "../assets/images/numbers-gradient.png";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { ArrowUpRight01Icon } from "@hugeicons/core-free-icons";
+import { Link } from "react-router-dom";
+import Reveal from "./Reveal";
+import CountUp from "./CountUp";
 
-type Props = {};
+const stats = [
+  { to: 200, suffix: "+", label: "Projects delivered", hint: "Across Africa, Asia & the USA" },
+  { to: 460, suffix: "+", label: "Active customers", hint: "Banks, telcos & enterprises" },
+  { to: 99.99, decimals: 2, suffix: "%", label: "Customer satisfaction", hint: "Long-term partnerships" },
+];
 
-const NumbersStory = (props: Props) => {
+const NumbersStory = () => {
   return (
-    <div className="w-full bg-black my-10">
-      <div className="w-[95%] lg:w-[87%] mx-auto flex justify-between items-center flex-col lg:flex-row">
-        <div>
-          <h1 className="w-full max-w-[625px] text-white text-[80px] font-semibold leading-[100px]">
+    <section className="bg-ink py-24 text-white">
+      <div className="mx-auto grid w-[92%] max-w-6xl gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
+        {/* Left — headline */}
+        <Reveal direction="right">
+          <span className="eyebrow text-brand-light">By the numbers</span>
+          <h2 className="mt-5 text-[40px] font-semibold leading-[1.05] tracking-tight sm:text-[56px]">
             Numbers are telling our story
-          </h1>
-          <p className="mt-[32px] text-[18px] text-[#A1A1AA] max-w-[440px]">
-            we let the numbers do the talking. Our commitment to excellence and
-            customer satisfaction is reflected in the data we gather from our
-            completed projects.
+          </h2>
+          <p className="mt-6 max-w-sm text-slate-400">
+            We don’t just promise results — we measure them. Here’s the impact we’ve
+            delivered for the organizations that trust us.
           </p>
-        </div>
-
-        <div
-          className="lg:w-1/2 p-10 my-10"
-          style={{
-            backgroundImage: `url(${numbersGradient})`,
-            backgroundSize: "140% 100%",
-            backgroundPosition: "center",
-          }}
-        >
-          <div
-            className="max-w-[425px] h-[533px] rounded-[10px]"
-            style={{
-              //   border: "1px solid",
-              //   borderImageSource:
-              //     "linear-gradient(98.24deg,#6DDCFF 0%, #7F60F9 100%)",
-              backgroundColor: "rgba(0, 0, 0, 0.7)",
-            }}
+          <Link
+            to="/projects"
+            className="mt-8 inline-flex items-center gap-2 text-brand-light transition-colors hover:text-white"
           >
-            <div
-              className="pl-[48px] w-full h-1/3 flex flex-col justify-center"
-              style={{
-                border: "1px solid",
-                borderImageSource:
-                  "linear-gradient(98.24deg,#6DDCFF 0%, #7F60F9 100%)",
-              }}
-            >
-              <h1 className="text-white text-[60px] leading-[66px] mb-[11px]">
-                200+
-              </h1>
-              <p className="text-[#A1A1AA] text-[18px]">Projects Delivered</p>
-            </div>
+            See our projects
+            <HugeiconsIcon icon={ArrowUpRight01Icon} size={18} />
+          </Link>
+        </Reveal>
 
-            <div
-              className="pl-[48px] w-full h-1/3 flex flex-col justify-center"
-              style={{
-                border: "1px solid",
-                borderImageSource:
-                  "linear-gradient(98.24deg,#6DDCFF 0%, #7F60F9 100%)",
-              }}
-            >
-              <h1 className="text-white text-[60px] leading-[66px] mb-[11px]">
-                460+
-              </h1>
-              <p className="text-[#A1A1AA] text-[18px]">
-                Active Customers Rate
-              </p>
-            </div>
-
-            <div className="pl-[48px] w-full h-1/3 flex flex-col justify-center">
-              <h1 className="text-white text-[60px] leading-[66px] mb-[11px]">
-                99.99%
-              </h1>
-              <p className="text-[#A1A1AA] text-[18px]">
-                Customer Satisfaction Rate
-              </p>
-            </div>
-          </div>
+        {/* Right — editorial stat rows */}
+        <div>
+          {stats.map((stat, i) => (
+            <Reveal key={stat.label} delay={i * 110}>
+              <div className="grid grid-cols-[auto_1fr] items-baseline gap-x-4 border-t border-white/10 py-6 first:border-t-0 sm:gap-x-6 sm:py-8">
+                <div className="w-[120px] shrink-0 bg-gradient-to-r from-white to-brand-light bg-clip-text font-bold leading-none text-transparent text-[clamp(36px,10vw,72px)] tracking-tight sm:w-[190px]">
+                  <CountUp to={stat.to} decimals={stat.decimals ?? 0} suffix={stat.suffix} />
+                </div>
+                <div className="pb-1">
+                  <p className="text-base font-semibold text-white sm:text-xl">{stat.label}</p>
+                  <p className="mt-1 text-xs text-slate-400 sm:text-sm">{stat.hint}</p>
+                </div>
+              </div>
+            </Reveal>
+          ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

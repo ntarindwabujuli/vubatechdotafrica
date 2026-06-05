@@ -1,49 +1,63 @@
-import React from "react";
 import aboutImage from "../assets/images/about-1.png";
+import Reveal from "./Reveal";
+import { HugeiconsIcon } from "@hugeicons/react";
+import { CheckmarkBadge01Icon } from "@hugeicons/core-free-icons";
 
-type Props = {};
+const highlights = [
+  "System Integration",
+  "Software",
+  "Network Security",
+  "Consultancy",
+];
 
-const AboutUs = (props: Props) => {
+const AboutUs = () => {
   return (
-    <div className="">
-      <h1 className="text-black py-[44px] text-center font-bold text-[42px]">
-        Welcome
-      </h1>
-      <p className="w-full max-w-[900px] text-center text-black mx-auto font-light">
-        At VubaTech, we are a premier IT service provider specializing in
-        delivering cutting-edge solutions tailored to meet the unique needs of
-        businesses worldwide. 
-      </p>
+    <section className="relative overflow-hidden bg-brand-radial py-24">
+      <div className="mx-auto flex w-[92%] max-w-6xl flex-col items-center gap-12 lg:flex-row lg:gap-16">
+        {/* Image — left */}
+        <Reveal className="w-full lg:w-1/2" direction="right">
+          <div className="relative">
+            <div className="absolute -inset-4 -z-10 rounded-[28px] bg-gradient-to-tr from-brand/25 via-brand-light/20 to-transparent blur-2xl" />
+            <img
+              className="w-full rounded-[22px] object-cover shadow-soft ring-1 ring-slate-100"
+              src={aboutImage}
+              alt="VubaTech data center"
+            />
+            <div className="absolute -bottom-6 -right-4 hidden rounded-2xl bg-white p-5 shadow-soft ring-1 ring-slate-100 sm:block">
+              <p className="text-3xl font-bold text-gradient-brand">15+</p>
+              <p className="text-xs font-medium text-slate-500">Years of expertise</p>
+            </div>
+          </div>
+        </Reveal>
 
-      <div className="flex flex-wrap my-20 w-[95%] lg:w-[85%] mx-auto gap-y-4">
-        <div className="w-full lg:w-1/2 pr-10">
-          <img
-            className="w-full max-w-[660px] h-full max-h-[485px] bg-[#DBEAFE] rounded-[20px]"
-            src={aboutImage}
-            alt="Data Center Image"
-          />
-        </div>
-        <div className="w-full lg:w-1/2 border-b border-[#CBD5E1] pb-4">
-          <p className="text-[#64748B] font-medium">About us</p>
-          <h1 className="text-[#090914] -tracking-[2px] leading-[62px] text-[52px] font-semibold mt-[7px] mb-[31px]">
-            Give Your Stress wings and Let it Fly Away Will Take Care of Your
-            Needs
-          </h1>
-          <p
-            className=" font-normal"
-            style={{ color: "rgba(24, 24, 27, 0.75)" }}
-          >
-            Vuba Technologies Limited is a leading multi-product and
-            multi-division system Integration & Software Company operating in
-            Africa, Asia and USA has provided support and system implementations
-            to companies across Five African Countries in East and Southern
-            African continent. We have physical offices in Bangladesh, USA,Sri Lanka,
-            Rwanda & Malawi, Also planning to expand the footprint into DRC,
-            Burundi and Zambia before end of 2025.
+        {/* Text — right */}
+        <Reveal className="w-full lg:w-1/2" direction="left" delay={120}>
+          <span className="eyebrow">Who we are</span>
+          <h2 className="mt-4 text-[34px] font-semibold leading-tight tracking-tight text-ink sm:text-[46px]">
+            Welcome to VubaTech
+          </h2>
+          <p className="mt-5 text-lg font-light text-slate-500">
+            We are a premier IT service provider specializing in cutting-edge solutions
+            tailored to the unique needs of businesses worldwide.
           </p>
-        </div>
+          <p className="mt-5 leading-relaxed text-slate-600">
+            Vuba Technologies Limited is a leading multi-product, multi-division system
+            integration &amp; software company operating across Africa, Asia and the USA.
+            With offices in Bangladesh, the USA, Sri Lanka, Rwanda &amp; Malawi, we are
+            expanding into DRC, Burundi and Zambia.
+          </p>
+
+          <ul className="mt-7 grid grid-cols-2 gap-3">
+            {highlights.map((tag) => (
+              <li key={tag} className="flex items-center gap-2.5 text-sm font-medium text-ink">
+                <HugeiconsIcon icon={CheckmarkBadge01Icon} size={20} className="shrink-0 text-brand" />
+                {tag}
+              </li>
+            ))}
+          </ul>
+        </Reveal>
       </div>
-    </div>
+    </section>
   );
 };
 

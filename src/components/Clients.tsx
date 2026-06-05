@@ -1,159 +1,66 @@
-import React from "react";
-import numbersGradient from "../assets/images/numbers-gradient.png";
-
 import airtel from "../assets/images/clinets/Airtel-Logo.png";
 import maicc from "../assets/images/clinets/maicc-logo-black.png";
 import urwegoLogo from "../assets/images/clinets/Urwego_full-color.png";
 import ungukaLogo from "../assets/images/clinets/ungukabank_logo.png";
-
 import ngaliLogo from "../assets/images/clinets/download-removebg-preview (3).png";
 import celebz from "../assets/images/clinets/CELEBZ-removebg-preview.png";
 import cur from "../assets/images/clinets/cur-removebg-preview.png";
 import fedaLogo from "../assets/images/clinets/FEDA-logo.png";
-
 import akilah from "../assets/images/clinets/akilah-removebg-preview.png";
 import locus from "../assets/images/clinets/LD-logo-removebg-preview.png";
 import kbLogo from "../assets/images/clinets/KB.png";
 import rpeca from "../assets/images/clinets/rpeca-removebg-preview.png";
-
 import mayFair from "../assets/images/clinets/MAYFAIR.png";
 import rinex from "../assets/images/clinets/rinex.png";
 import ricta from "../assets/images/clinets/ricta.png";
 import bankofafrica from "../assets/images/clinets/bankofafrica-removebg-preview.png";
-type Props = {};
+import Reveal from "./Reveal";
 
-const Clients = (props: Props) => {
+const clients = [
+  { src: airtel, name: "Airtel" },
+  { src: maicc, name: "MAICC" },
+  { src: urwegoLogo, name: "Urwego" },
+  { src: ungukaLogo, name: "Unguka Bank" },
+  { src: ngaliLogo, name: "Ngali" },
+  { src: celebz, name: "Celebz" },
+  { src: cur, name: "CUR" },
+  { src: fedaLogo, name: "FEDA" },
+  { src: akilah, name: "Akilah" },
+  { src: locus, name: "Locus" },
+  { src: kbLogo, name: "KB" },
+  { src: rpeca, name: "RPECA" },
+  { src: mayFair, name: "Mayfair" },
+  { src: rinex, name: "Rinex" },
+  { src: ricta, name: "RICTA" },
+  { src: bankofafrica, name: "Bank of Africa" },
+];
+
+const Clients = () => {
   return (
-    <div className="w-full bg-black">
-        <div
-            className="w-full py-8 block justify-center lg:block"
-            style={{
-                border: "1px solid",
-                borderImageSource:
-                  "linear-gradient(98.24deg,#6DDCFF 0%, #7F60F9 100%)",
-            }}
-            >
-                <div className="my-2 w-full h-1/3 flex justify-center"> 
-                    <p className="text-xl text-white font-semibold block pb-4">Our Clients</p>
-                </div>
+    <section className="relative border-y border-slate-100 bg-slate-50 py-24">
+      <div className="pointer-events-none absolute inset-0 bg-brand-radial opacity-60" />
+      <Reveal className="relative text-center">
+        <span className="eyebrow justify-center">Trusted by</span>
+        <h2 className="section-title mt-4">Our Clients</h2>
+        <p className="mx-auto mt-4 max-w-xl text-slate-500">
+          Leading banks, telcos and institutions across the region rely on VubaTech.
+        </p>
+      </Reveal>
 
-                <div className="lg:p-4 lgw-full h-1/3 lg:flex lg:justify-center">               
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center">
-                            <img src={airtel} alt="Description of the image" className="h-20"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center pt-2">
-                            <img src={maicc} alt="Description of the image" className="w-26 h-16"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center pt-2">
-                            <img src={urwegoLogo} alt="Description of the image" className="w-26 h-16"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center py-6">
-                            <img src={ungukaLogo} alt="Description of the image" className="h-10"/>
-                        </div>
-                    </div>
-                </div>
-
-                <div className="flex justify-center my-6">
-                    <div className="line w-11/12 border-[.5px] border-gray-600"></div>
-                </div>
-
-                <div className="lg:p-4 lgw-full h-1/3 lg:flex lg:justify-center">               
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="pl-16">
-                            <img src={ngaliLogo} alt="Description of the image" className="h-20"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center">
-                            <img src={celebz} alt="Description of the image" className="h-24 w-32"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center pt-2">
-                            <img src={cur} alt="Description of the image" className="w-26 h-20"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center pt-1">
-                            <img src={fedaLogo} alt="Description of the image" className="h-20"/>
-                        </div>
-                    </div>
-                </div>
-
-                <div className="flex justify-center my-6">
-                    <div className="line w-11/12 border-[.5px] border-gray-600"></div>
-                </div>              
-
-                <div className="lg:p-4 lgw-full h-1/3 lg:flex lg:justify-center">               
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center pt-3">
-                            <img src={akilah} alt="Description of the image" className="h-16"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center pt-1">
-                            <img src={locus} alt="Description of the image" className="h-20"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center">
-                            <img src={kbLogo} alt="Description of the image" className="h-20"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center py-1">
-                            <img src={rpeca} alt="Description of the image" className="h-16"/>
-                        </div>
-                    </div>
-                </div>
-
-                <div className="flex justify-center my-6">
-                    <div className="line w-11/12 border-[.5px] border-gray-600"></div>
-                </div>
-
-                <div className="lg:p-4 lgw-full h-1/3 lg:flex lg:justify-center">               
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center py-1">
-                            <img src={mayFair} alt="Description of the image" className="h-16"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center pt-3">
-                            <img src={rinex} alt="Description of the image" className="w-36 h-16"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center py-3">
-                            <img src={ricta} alt="Description of the image" className="w-26 h-16"/>
-                        </div>
-                    </div>
-
-                    <div className="bg-white lg:w-3/12 mx-5 my-5 w-10/12 lg:justify-center rounded-xl lg:mx-10">
-                        <div className="flex justify-center pt-4">
-                            <img src={bankofafrica} alt="Description of the image" className="w-26 h-16"/>
-                        </div>
-                    </div>
-                </div>
+      <div className="relative mx-auto mt-14 grid w-[92%] max-w-6xl grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+        {clients.map((client, i) => (
+          <Reveal key={client.name} delay={(i % 4) * 70}>
+            <div className="group grid h-28 place-items-center rounded-2xl border border-slate-100 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand/30 hover:shadow-card">
+              <img
+                src={client.src}
+                alt={client.name}
+                className="max-h-14 w-auto max-w-[80%] object-contain grayscale-0 transition-all duration-300 group-hover:grayscale"
+              />
             </div>
-    </div>
+          </Reveal>
+        ))}
+      </div>
+    </section>
   );
 };
 

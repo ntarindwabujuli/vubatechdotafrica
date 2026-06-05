@@ -1,3 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
 @tailwind base;
-@tailwind utilities;
 @tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply font-sans text-ink antialiased bg-white;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: rgba(0, 163, 255, 0.2);
+  }
+
+  /* Branded scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #00a3ff, #053aaf);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #eef4fb;
+  }
+}
+
+@layer components {
+  /* Frosted-glass surface (used by the sticky nav) */
+  .glass {
+    @apply bg-white/10 backdrop-blur-xl border-b border-white/15;
+  }
+
+  /* Gradient text in brand colors */
+  .text-gradient {
+    @apply bg-gradient-to-r from-white via-brand-light to-brand bg-clip-text text-transparent;
+  }
+  .text-gradient-brand {
+    @apply bg-gradient-to-r from-brand via-[#458DE8] to-brand-deep bg-clip-text text-transparent;
+  }
+
+  /* Small uppercase label above section headings */
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-brand;
+  }
+  .eyebrow::before {
+    content: '';
+    @apply h-px w-6 bg-brand/60;
+  }
+
+  .section-title {
+    @apply text-center font-bold text-ink text-[34px] sm:text-[42px] tracking-tight;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-8 py-3 font-semibold text-white
+      bg-gradient-to-r from-brand to-brand-deep shadow-glow transition-all duration-300
+      hover:-translate-y-0.5 hover:shadow-[0_22px_60px_-12px_rgba(0,163,255,0.6)] active:translate-y-0;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-8 py-3 font-semibold
+      border border-brand/30 text-brand bg-white/70 transition-all duration-300
+      hover:bg-brand hover:text-white hover:border-brand;
+  }
+
+  /* Lift-on-hover card */
+  .card {
+    @apply rounded-2xl bg-white border border-slate-100 shadow-card transition-all duration-300
+      hover:-translate-y-1.5 hover:shadow-soft;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

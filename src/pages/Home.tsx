@@ -8,9 +8,12 @@ import GetInTouch from "@/components/GetInTouch";
 import Partners from "@/components/Partners";
 import LearnMore from "@/components/LearnMore";
 import Clients from "@/components/Clients";
+import ScrollProgress from "@/components/ScrollProgress";
+
 const Home = () => {
   return (
     <div className="homePage">
+      <ScrollProgress />
       <NavBar />
       <Welcome />
       <AboutUs />
